@@ -1,1 +1,0 @@
-# Spotahome Scraper Package
