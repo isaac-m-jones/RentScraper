@@ -1,0 +1,169 @@
+{
+  "capturedAt": "2026-06-23T04:44:43Z",
+  "request": {
+    "method": "POST",
+    "url": "https://www.spotahome.com/marketplace/graphql",
+    "headers": {
+      "accept": "application/json",
+      "content-type": "application/json",
+      "referer": "https://www.spotahome.com/s/milan",
+      "user-agent": "browser-like UA"
+    },
+    "body": {
+      "operationName": "MarkersBounds",
+      "variables": {
+        "cityId": "milan",
+        "filters": {
+          "page": 1,
+          "sortBy": "DataScience-model5B-exploration",
+          "flexibleMoveIn": 1,
+          "flexibleMoveOut": 1
+        },
+        "bounds": null,
+        "limit": 12
+      },
+      "query": "query MarkersBounds($cityId: String!, $filters: FiltersInput, $bounds: MapBounds, $limit: Int) { search(cityId: $cityId, filters: $filters, limit: $limit, bounds: $bounds) { totalMarkers markers { id coord instantBooking minimumPrice so totalCountMultilisting } } }"
+    }
+  },
+  "response": {
+    "data": {
+      "search": {
+        "totalMarkers": 7612,
+        "markers": [
+          {
+            "id": 1615536,
+            "coord": [
+              9.166985827970771,
+              45.502175434895044
+            ],
+            "instantBooking": false,
+            "minimumPrice": 1270,
+            "so": null,
+            "totalCountMultilisting": null
+          },
+          {
+            "id": 379405,
+            "coord": [
+              9.204115637237374,
+              45.46170779552911
+            ],
+            "instantBooking": false,
+            "minimumPrice": 1250,
+            "so": null,
+            "totalCountMultilisting": null
+          },
+          {
+            "id": 409099,
+            "coord": [
+              9.227093057727632,
+              45.46616281187393
+            ],
+            "instantBooking": false,
+            "minimumPrice": 600,
+            "so": null,
+            "totalCountMultilisting": null
+          },
+          {
+            "id": 240571,
+            "coord": [
+              9.20717344426032,
+              45.49401950166603
+            ],
+            "instantBooking": false,
+            "minimumPrice": 990,
+            "so": null,
+            "totalCountMultilisting": null
+          },
+          {
+            "id": 608773,
+            "coord": [
+              9.174058191661448,
+              45.516332464797976
+            ],
+            "instantBooking": false,
+            "minimumPrice": 1100,
+            "so": null,
+            "totalCountMultilisting": null
+          },
+          {
+            "id": 1623325,
+            "coord": [
+              9.191259381397387,
+              45.498052522443494
+            ],
+            "instantBooking": false,
+            "minimumPrice": 2650,
+            "so": null,
+            "totalCountMultilisting": null
+          },
+          {
+            "id": 444348,
+            "coord": [
+              9.161536573609489,
+              45.501004424311624
+            ],
+            "instantBooking": false,
+            "minimumPrice": 300,
+            "so": null,
+            "totalCountMultilisting": null
+          },
+          {
+            "id": 1597451,
+            "coord": [
+              9.177137860472943,
+              45.433539751747006
+            ],
+            "instantBooking": false,
+            "minimumPrice": 550,
+            "so": null,
+            "totalCountMultilisting": null
+          },
+          {
+            "id": 1588896,
+            "coord": [
+              9.194254660208445,
+              45.5034028208084
+            ],
+            "instantBooking": false,
+            "minimumPrice": 800,
+            "so": null,
+            "totalCountMultilisting": null
+          },
+          {
+            "id": 1609794,
+            "coord": [
+              9.164058599523067,
+              45.44615678202263
+            ],
+            "instantBooking": false,
+            "minimumPrice": 750,
+            "so": null,
+            "totalCountMultilisting": null
+          },
+          {
+            "id": 411824,
+            "coord": [
+              9.226913788952967,
+              45.466083812609604
+            ],
+            "instantBooking": false,
+            "minimumPrice": 425,
+            "so": null,
+            "totalCountMultilisting": null
+          },
+          {
+            "id": 409098,
+            "coord": [
+              9.226840265064828,
+              45.466286802209396
+            ],
+            "instantBooking": false,
+            "minimumPrice": 425,
+            "so": null,
+            "totalCountMultilisting": null
+          }
+        ]
+      }
+    }
+  }
+}

@@ -140,24 +140,40 @@ RentScraper automates the retrieval of listings, extracts both structured fields
 
 **Goal:** Understand exactly how Spotahome serves listing data before writing a single line of production code.
 
-- [ ] Open the Spotahome Milan search page in a browser with DevTools Network tab open.
-- [ ] Determine whether listings are rendered via:
+- [x] Open the Spotahome Milan search page in a browser with DevTools Network tab open.
+- [x] Determine whether listings are rendered via:
   - Static HTML only
   - Server-side hydration JSON embedded in the page
   - XHR / Fetch calls to an internal API
-- [ ] Record all network requests that return listing data. Note the URL patterns, query parameters (city, page, price range, etc.), and HTTP method (GET/POST).
-- [ ] Identify all request headers required to receive a valid response (e.g. `User-Agent`, `Accept`, `Cookie`, `Authorization`, `x-api-key`, or any CSRF token).
-- [ ] Open a single listing detail page and repeat: record the network request that returns full listing data including the description field.
-- [ ] Save one raw listing-list response payload to `research/sample_list_response.json`.
-- [ ] Save one raw listing-detail response payload to `research/sample_detail_response.json`.
-- [ ] Document your findings in `research/NOTES.md`, covering:
+- [x] Record all network requests that return listing data. Note the URL patterns, query parameters (city, page, price range, etc.), and HTTP method (GET/POST).
+- [x] Identify all request headers required to receive a valid response (e.g. `User-Agent`, `Accept`, `Cookie`, `Authorization`, `x-api-key`, or any CSRF token).
+- [x] Open a single listing detail page and repeat: record the network request that returns full listing data including the description field.
+- [x] Save one raw listing-list response payload to `research/sample_list_response.json`.
+- [x] Save one raw listing-detail response payload to `research/sample_detail_response.json`.
+- [x] Document your findings in `research/NOTES.md`, covering:
   - Base URL for search
   - Base URL for listing detail
   - Pagination mechanism (offset, page number, cursor)
   - Rate-limit signals observed (HTTP 429, Retry-After header)
   - Any anti-bot measures noticed (Cloudflare, CAPTCHA)
 
-**Validation:** You can describe exactly which HTTP request to make in order to retrieve 10 listings without using a browser.
+**Phase 0 status:** Complete. Findings and sample payloads are saved in:
+
+- [`research/NOTES.md`](research/NOTES.md)
+- [`research/sample_list_response.json`](research/sample_list_response.json)
+- [`research/sample_detail_response.json`](research/sample_detail_response.json)
+
+**Recon summary:**
+
+- Spotahome Milan search data is served through a combination of rendered HTML, JSON-LD, embedded React Router hydration data, REST-style frontend APIs, and GraphQL.
+- Confirmed list/search request: `POST https://www.spotahome.com/marketplace/graphql` using the `MarkersBounds` GraphQL query with `cityId: "milan"`, `filters.page`, optional filter fields, optional map `bounds`, and `limit`.
+- Confirmed detail-style JSON request: `GET https://www.spotahome.com/api/fe/marketplace/homecards?ids%5B%5D=1615536&city=milan&page=1`.
+- Listing pages also embed richer detail data in the React Router hydration stream.
+- Required headers for successful probes were browser-like `User-Agent`, `Accept`, `Referer`, and `Content-Type: application/json` for GraphQL. No auth token was required during low-volume reconnaissance.
+- Cloudflare is present and sets `__cf_bm`; no CAPTCHA or hard block was observed during the probes.
+- Direct `GET /api/fe/marketplace/rentable-unit/1615536` returned `410 Gone`, so that route is not yet usable with the visible ad id.
+
+**Validation:** Complete. `research/sample_list_response.json` demonstrates a browser-free request returning Milan listing IDs and marker data.
 
 ---
 

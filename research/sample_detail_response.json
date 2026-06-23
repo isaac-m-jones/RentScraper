@@ -1,0 +1,229 @@
+{
+  "capturedAt": "2026-06-23T04:45:20Z",
+  "request": {
+    "method": "GET",
+    "url": "https://www.spotahome.com/api/fe/marketplace/homecards?ids%5B%5D=1615536&city=milan&page=1",
+    "headers": {
+      "accept": "application/json, text/plain, */*",
+      "referer": "https://www.spotahome.com/s/milan",
+      "user-agent": "browser-like UA"
+    }
+  },
+  "response": {
+    "ok": true,
+    "data": {
+      "homecards": [
+        {
+          "id": 1615536,
+          "features": {
+            "3000": true,
+            "3008": true,
+            "3009": true,
+            "3013": true,
+            "3015": true,
+            "3100": true,
+            "4000": true,
+            "4004": true,
+            "4103": true,
+            "5000": true,
+            "5001": true,
+            "5002": true,
+            "5003": true,
+            "6000": true,
+            "6001": true
+          },
+          "adId": 1615536,
+          "roomId": null,
+          "type": "apartment",
+          "title": "2-bedroom flat for rent in Bovisa, Milan",
+          "mainPhotoUrl": "https://photos.spotahome.com/smw_768/e652e95d0921b2544ec96bbd577c39199a54ad3c41ca4c779693741c.jpg",
+          "photoUrls": {
+            "homecardHidpi": "https://photos.spotahome.com/pt_640_480/e652e95d0921b2544ec96bbd577c39199a54ad3c41ca4c779693741c.jpg",
+            "homecard": "https://photos.spotahome.com/pt_320_240/e652e95d0921b2544ec96bbd577c39199a54ad3c41ca4c779693741c.jpg"
+          },
+          "pricePerMonth": 1270,
+          "monthlyPrice": {
+            "type": "byMonth",
+            "minimumPrice": 1270,
+            "pricesByMonth": {
+              "jan": 1370,
+              "feb": 1270,
+              "mar": 1570,
+              "apr": 2570,
+              "may": 2170,
+              "jun": 2170,
+              "jul": 2170,
+              "aug": 1720,
+              "sep": 2520,
+              "oct": 2520,
+              "nov": 1570,
+              "dec": 1570
+            },
+            "pricesByDay": null
+          },
+          "visited": false,
+          "neighborhoodName": "unsupported neighborhood name",
+          "runnerName": null,
+          "url": "/milan/for-rent:apartments/1615536",
+          "favorite": false,
+          "checked": false,
+          "currencySymbol": "€",
+          "currencyLabel": "EUR",
+          "currencyIsoCode": "EUR",
+          "sharedRoom": false,
+          "roomType": [
+            6000,
+            6001
+          ],
+          "aptFeatures": [
+            3009,
+            3008,
+            3100,
+            3000,
+            3013,
+            3015
+          ],
+          "roomFeatures": [
+            4103,
+            4000,
+            4004
+          ],
+          "suitFeatures": [],
+          "relevance": null,
+          "city": "milan",
+          "refreshAvailabilitiesDate": "2026-06-17T06:43:39+0000",
+          "reviews": {
+            "count": 0,
+            "ratingAverage": 0
+          },
+          "instantBooking": {
+            "isEnabled": false,
+            "rules": []
+          },
+          "isNew": false,
+          "firstAvailableDate": "2026-06-23T00:00:00+0000",
+          "isSuperlister": false,
+          "cancellationPolicy": "standard",
+          "bookingConditions": {
+            "securityDepositType": "fixed",
+            "securityDepositValue": 200000,
+            "adminFeeType": "noAdminFee",
+            "adminFeeValue": 0,
+            "contractDurationTypesAllowed": [
+              "temporal"
+            ],
+            "hasVetting": true,
+            "hasRentCollection": true,
+            "hasDepositProtection": true
+          },
+          "plan": "select",
+          "photos": [
+            {
+              "src": "https://photos.spotahome.com/pt_640_480/e652e95d0921b2544ec96bbd577c39199a54ad3c41ca4c779693741c.jpg"
+            },
+            {
+              "src": "https://photos.spotahome.com/pt_640_480/00c26fbf16bb9ae61ae37e423517cb3e62d8b1db223dd0b79b55147b.jpg"
+            },
+            {
+              "src": "https://photos.spotahome.com/pt_640_480/6745cf9bc95f97c101cc246404715e27831f7ed4709f780fb029475f.jpg"
+            },
+            {
+              "src": "https://photos.spotahome.com/pt_640_480/2cf144cb6fda04e4e18108f75f747fcffda80bb9b0a1f8d51bf8d8e7.jpg"
+            },
+            {
+              "src": "https://photos.spotahome.com/pt_640_480/f9c3183eab816053a674e70be8779aff88af93330809e7acc4d0fe39.jpg"
+            },
+            {
+              "src": "https://photos.spotahome.com/pt_640_480/aeea5c571a40fccbb1fde9fe6d6b989cce13e31db756008edac25f33.jpg"
+            },
+            {
+              "src": "https://photos.spotahome.com/pt_640_480/7fa08f7c602befa877eddcf0f1b441ea8a0e510c228237e7791ca729.jpg"
+            },
+            {
+              "src": "https://photos.spotahome.com/pt_640_480/7f413ef55a40b84db56d7eeddded3eef0c61302d5fc8cd0797a8ba29.jpg"
+            },
+            {
+              "src": "https://photos.spotahome.com/pt_640_480/75e2a7d8470706b716a0aa0d5b6432670f3241b7637a000a4f620797.jpg"
+            },
+            {
+              "src": "https://photos.spotahome.com/pt_640_480/d605b0484a5e37a190a6a4f253e49d875548a39df47fea377b593752.jpg"
+            },
+            {
+              "src": "https://photos.spotahome.com/pt_640_480/7368a89568b8c0810218d3e83b8d14905ab0d1b42b837280439a8cb4.jpg"
+            },
+            {
+              "src": "https://photos.spotahome.com/pt_640_480/95d59ded3d7f08e308f160331b899b4cde5d8e18581e61665c4131a0.jpg"
+            },
+            {
+              "src": "https://photos.spotahome.com/pt_640_480/d26ae0295d07d6a7359c98926bb0638da0b36caa161ae1cc82b1f0af.jpg"
+            },
+            {
+              "src": "https://photos.spotahome.com/pt_640_480/52173599b09c7fe6ff396affc38b7e72dff41178c43a75a2e642024a.jpg"
+            },
+            {
+              "src": "https://photos.spotahome.com/pt_640_480/d2c1932b4f9129aef9b09d77ea8430c59d16177203c98e31079bd187.jpg"
+            },
+            {
+              "src": "https://photos.spotahome.com/pt_640_480/0b9e411ee7d2d9b12d3faa6b4e835a25e9090e436594384e276536bc.jpg"
+            },
+            {
+              "src": "https://photos.spotahome.com/pt_640_480/d618bfd0ff5167281a4faf1d99da7a7cc90f8fda6263e3d47af41c64.jpg"
+            },
+            {
+              "src": "https://photos.spotahome.com/pt_640_480/f4c4ed1d42d29fc13de9f169df2ab22ebd3b5a6d5b3df2c4fbfcf990.jpg"
+            },
+            {
+              "src": "https://photos.spotahome.com/pt_640_480/3f0a65be3d8a15b8c762d9cfb0c2d9e1c1cac893b3aa42c04195fc17.jpg"
+            },
+            {
+              "src": "https://photos.spotahome.com/pt_640_480/927fb226bb1fd049570e45b2d44ac78b9008d0cf7ec8868ff8b422cf.jpg"
+            }
+          ],
+          "otherPropertyPhotos": [],
+          "offers": [
+            {
+              "id": "71de9f00-7eeb-4d00-b3e9-52f4cf757efc",
+              "discountType": "percentage",
+              "discountValue": 5,
+              "minStay": 270,
+              "maxStay": 360
+            }
+          ],
+          "numberOfBathrooms": 1,
+          "numberOfBedrooms": 2,
+          "landlordId": "29736d51-fa82-477c-b116-2a7903d56306",
+          "location": {
+            "street": "Via degli Imbriani",
+            "postalCode": "20121",
+            "city": "Milano",
+            "coord": [
+              9.16681,
+              45.50203
+            ]
+          },
+          "contractDurationTypesAllowed": null,
+          "score": {
+            "points": 63,
+            "label": "high"
+          },
+          "firstPublishedDate": "2026-06-05T07:08:26+0000",
+          "updateDate": "2026-06-17T07:49:00+0000",
+          "area": 61,
+          "roomArea": null,
+          "bills": {
+            "5000": true,
+            "5001": true,
+            "5002": true,
+            "5003": true
+          },
+          "description": "This fully furnished 2-bedroom apartment in Bovisa, Milan, provides a comfortable living experience with features such as an equipped kitchen, elevator, dishwasher, washing machine, oven, and included electricity, water, gas, and WiFi. Couples are not allowed.\n\nBovisa offers convenient amenities and cultural attractions. Nearby, you'll find markets including La Scelta, Penny, and Index Minimarket for daily needs. Discover local landmarks like Street Art Foglie e Arbusti, Fontana di Piazza Bausan, and Rifugio Antiaereo 87, alongside restaurants like Gelateria Dolci Storie and Chinese cuisine at Sakura.",
+          "homecardDescription": "This fully furnished 2-bedroom apartment in Bovisa, Milan, provides a comfortable living experience with features such as an equipped kitchen, elevator, dishwasher, washing machine, oven, and included electricity, water, gas, and WiFi. Couples are not allowed.\n\nBovisa offers convenient amenities and cultural attractions. Nearby, you'll find markets including La Scelta, Penny, and Index Minimarket for daily needs. Discover local landmarks like Street Art Foglie e Arbusti, Fontana di Piazza Bausan, and Rifugio Antiaereo 87, alongside restaurants like Gelateria Dolci Storie and Chinese cuisine at Sakura.",
+          "landlord": {
+            "responseRate": null,
+            "responseRateState": null
+          }
+        }
+      ]
+    }
+  }
+}
